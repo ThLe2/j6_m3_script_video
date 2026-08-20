@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La publicité foncière — TMK Performances</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d2b56; --bleu: #1452a3; --ciel: #e8f1fc;
+    --sarcelle: #0f766e; --ambre: #b45309;
+    --texte: #1f2937; --gris: #5b6b80; --filet: #d7e3f2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #f6f9fd; color: var(--texte);
+    font-family: "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.6;
+  }
+  h1, h2, h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 700; }
+  .avertissement {
+    background: #b91c1c; color: #fff; text-align: center;
+    padding: 8px 16px; font-size: .82rem; font-weight: 700; letter-spacing: .02em;
+  }
+  .hero { background: var(--navy); color: #fff; padding: 34px 20px 30px; }
+  .contenu { max-width: 960px; margin: 0 auto; }
+  .tag {
+    display: inline-block; background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.28);
+    color: #dbe8fa; padding: 4px 12px; border-radius: 999px;
+    font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  }
+  .hero h1 { margin: 14px 0 6px; font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.2; }
+  .hero p { margin: 0; color: #c9dbf3; font-size: 1.02rem; }
+  .pastilles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .pastille {
+    background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22);
+    border-radius: 8px; padding: 5px 11px; font-size: .82rem; color: #e6effb;
+  }
+  main { max-width: 960px; margin: -18px auto 0; padding: 0 20px 40px; }
+  .carte {
+    background: #fff; border: 1px solid var(--filet); border-radius: 14px;
+    overflow: hidden; box-shadow: 0 6px 22px rgba(13,43,86,.09);
+  }
+  .objectifs { background: var(--ciel); border-bottom: 1px solid var(--filet); padding: 18px 22px; }
+  .objectifs h2 {
+    margin: 0 0 8px; font-size: .8rem; text-transform: uppercase; letter-spacing: .09em;
+    color: var(--sarcelle); font-family: "Nunito", sans-serif; font-weight: 700;
+  }
+  .objectifs ul { margin: 0; padding-left: 20px; }
+  .objectifs li { margin-bottom: 4px; }
+  .cadre-video { background: #000; }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  .barre {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    padding: 14px 22px; border-top: 1px solid var(--filet); background: #fbfdff;
+  }
+  .barre label { font-size: .88rem; font-weight: 700; color: var(--navy); }
+  select {
+    font-family: inherit; font-size: .9rem; padding: 6px 10px;
+    border: 1px solid var(--filet); border-radius: 8px; background: #fff; color: var(--texte);
+  }
+  .note { font-size: .82rem; color: var(--gris); margin-left: auto; }
+  .erreur {
+    display: none; margin: 0; padding: 20px 22px;
+    background: #fef2f2; border-top: 3px solid #b91c1c; color: #7f1d1d;
+  }
+  .erreur strong { display: block; margin-bottom: 6px; font-size: 1rem; }
+  .erreur code { background: #fff; padding: 1px 6px; border-radius: 4px; font-size: .86rem; }
+  footer { background: var(--navy); color: #b9cde8; text-align: center; padding: 18px; font-size: .82rem; }
+  footer strong { color: #fff; }
+  .filet-or { height: 3px; background: var(--ambre); }
+</style>
+</head>
+<body>
+
+<div class="avertissement">Document de travail pédagogique — Ne constitue pas un document officiel</div>
+
+<header class="hero">
+  <div class="contenu">
+    <span class="tag">Journée 6 · Module 3</span>
+    <h1>La publicité foncière</h1>
+    <p>Fichier immobilier, effet relatif et règle du rang</p>
+    <div class="pastilles">
+      <span class="pastille">Durée : 8 min 15 s</span>
+      <span class="pastille">Qualité : 1280×720</span>
+      <span class="pastille">Vitesse par défaut : 0,9×</span>
+    </div>
+  </div>
+</header>
+<div class="filet-or"></div>
+
+<main>
+  <div class="carte">
+    <section class="objectifs">
+      <h2>À l'issue de cette capsule, vous saurez</h2>
+      <ul>
+      <li>Identifier les trois fonctions de la publicité foncière</li>
+      <li>Expliquer l&#x27;effet relatif</li>
+      <li>Appliquer la règle du rang, y compris à dépôts le même jour</li>
+      <li>Repérer les apports de l&#x27;ordonnance de 2024</li>
+      </ul>
+    </section>
+
+    <div class="cadre-video">
+      <video id="lecteur" controls preload="metadata" playsinline controlsList="nodownload">
+        <source src="j6_m3_script_video.mp4" type="video/mp4">
+        Votre navigateur ne sait pas lire cette vidéo.
+      </video>
+    </div>
+
+    <div class="barre">
+      <label for="vitesse">Vitesse de lecture</label>
+      <select id="vitesse"><option value="0.75">0,75×</option><option value="0.9" selected>0,9×</option><option value="1.0">1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
+      <span class="note">La vitesse réduite est conseillée sur les passages chiffrés.</span>
+    </div>
+
+    <div class="erreur" id="erreur">
+      <strong>La vidéo n'a pas pu être chargée.</strong>
+      Vérifiez que le fichier <code>j6_m3_script_video.mp4</code> se trouve bien dans le même dossier que cette page,
+      puis rechargez. Si le problème persiste, signalez-le à votre gestionnaire de formation.
+    </div>
+  </div>
+</main>
+
+<footer><strong>TMK Performances</strong> — Organisme de formation · Siret 49841924100027 · NAF 8559A</footer>
+
+<script>
+  (function () {
+    var lecteur = document.getElementById("lecteur");
+    var selecteur = document.getElementById("vitesse");
+    var erreur = document.getElementById("erreur");
+
+    function appliquer() { lecteur.playbackRate = parseFloat(selecteur.value); }
+
+    selecteur.addEventListener("change", appliquer);
+    lecteur.addEventListener("loadedmetadata", appliquer);
+    lecteur.addEventListener("play", appliquer);
+    lecteur.addEventListener("ratechange", function () {
+      var voulu = parseFloat(selecteur.value);
+      if (Math.abs(lecteur.playbackRate - voulu) > 0.01) { lecteur.playbackRate = voulu; }
+    });
+    lecteur.addEventListener("error", function () { erreur.style.display = "block"; });
+    var source = lecteur.querySelector("source");
+    if (source) { source.addEventListener("error", function () { erreur.style.display = "block"; }); }
+    appliquer();
+  })();
+</script>
+</body>
+</html>
